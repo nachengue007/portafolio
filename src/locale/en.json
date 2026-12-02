@@ -25,6 +25,8 @@
       "education": "Experience/Education", 
       "aboutPortafolio": "About this Portfolio", 
       "title": "FullStack Web Application Developer",
+      "home": "Home",
+      "contact": "Contact",
       "socials": {
         "linkedin": "My Linkedin",
         "github": "My GitHub repositories",
@@ -32,6 +34,11 @@
         "youtube": "My Youtube channel",
         "email": "My contact email"
       }
+    },
+    "ui": {
+      "menu": "Menu",
+      "prev": "Previous",
+      "next": "Next"
     },
     "about": {
       "text1": "Hey!, I'm <b>Ignacio Fonseca</b>, a <b>Fullstack Developer in training</b>. I currently work with <b>Next.js and React</b>, and on my own I'm learning <b>ASP.NET</b> to strengthen my backend skills.",

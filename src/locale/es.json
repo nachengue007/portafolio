@@ -25,6 +25,8 @@
       "education": "Experiencia/Educacion", 
       "aboutPortafolio": "Sobre este portafolio", 
       "title": "Desarrollador FullStack de Aplicaciones Web",
+      "home": "Inicio",
+      "contact": "Contacto",
       "socials": {
         "linkedin": "Mi Linkedin",
         "github": "Mis repositorios de GitHub",
@@ -32,6 +34,11 @@
         "youtube": "Mi canal de Youtube",
         "email": "Mi email para contacto"
       }
+    },
+    "ui": {
+      "menu": "Menú",
+      "prev": "Anterior",
+      "next": "Siguiente"
     },
     "about": {
       "text1": "Hola, soy <b>Ignacio Fonseca</b>, un <b>Fullstack Developer en formación</b>. Actualmente trabajo con <b>Next.js y React</b>, y por mi cuenta estoy aprendiendo <b>ASP.NET</b> para fortalecer mis habilidades en el backend.",
