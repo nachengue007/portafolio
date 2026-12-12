@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useReducedMotion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 
-import { ProjectPanel } from "../components/projects/ProjectPanel";
+import { ProjectPanel } from "../components/Projects/ProjectPanel";
 import { Section } from "../components/ui/Section";
 import { getProyectos } from "../data/projects";
 
